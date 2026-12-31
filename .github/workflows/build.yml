@@ -1,0 +1,88 @@
+name: Build CamKey
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  android:
+    name: Android APK
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+
+      - name: Download hand-tracking model
+        run: |
+          mkdir -p app/src/main/assets
+          curl -fsSL -o app/src/main/assets/hand_landmarker.task \
+            https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
+
+      - name: Unit tests
+        run: gradle --no-daemon --stacktrace testDebugUnitTest
+
+      - name: Build APK
+        run: gradle --no-daemon --stacktrace assembleRelease
+
+      - name: Collect APK
+        run: cp app/build/outputs/apk/release/app-release.apk CamKey.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CamKey-apk
+          path: CamKey.apk
+
+  receiver-windows:
+    name: PC receiver (Windows .exe)
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Build exe
+        run: |
+          pip install pynput pyinstaller
+          pyinstaller --onefile --name CamKeyReceiver receiver/camkey_receiver.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CamKeyReceiver-windows
+          path: dist/CamKeyReceiver.exe
+
+  release:
+    name: Publish release
+    needs: [android, receiver-windows]
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: out
+          merge-multiple: true
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.${{ github.run_number }}
+          name: CamKey 1.0.${{ github.run_number }}
+          make_latest: true
+          body: |
+            **CamKey.apk** – install on your Android phone.
+            **CamKeyReceiver.exe** – only needed for Wi-Fi / USB mode on Windows (Bluetooth mode needs nothing on the PC).
+            **camkey_receiver.py** – the same receiver for macOS / Linux (`pip install pynput`).
+          files: |
+            out/CamKey.apk
+            out/CamKeyReceiver.exe
+            receiver/camkey_receiver.py

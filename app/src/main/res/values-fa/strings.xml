@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="connect">اتصال</string>
+    <string name="calibrate">تنظیم کیبورد</string>
+    <string name="practice">تمرین</string>
+    <string name="settings">تنظیمات</string>
+    <string name="mode_keyboard">⌨ کیبورد</string>
+    <string name="mode_mouse">🖱 موس</string>
+    <string name="typed_hint">متن تایپ‌شده اینجا نمایش داده می‌شود</string>
+    <string name="status_local">حالت تست – تایپ فقط روی همین گوشی</string>
+    <string name="need_camera">اجازه دوربین لازم است</string>
+    <string name="model_failed">تشخیص دست روی این گوشی اجرا نشد</string>
+
+    <string name="conn_title">تایپ به کجا برود؟</string>
+    <string name="conn_local">فقط همین گوشی (تست / تمرین)</string>
+    <string name="conn_bt">بلوتوث به‌عنوان کیبورد و موس (بدون نصب برنامه روی کامپیوتر)</string>
+    <string name="conn_wifi_auto">وای‌فای – پیدا کردن خودکار کامپیوتر</string>
+    <string name="conn_wifi_ip">وای‌فای – وارد کردن IP</string>
+    <string name="conn_usb">کابل USB</string>
+
+    <string name="bt_title">بلوتوث</string>
+    <string name="bt_discoverable">قابل‌مشاهده کردن گوشی</string>
+    <string name="bt_help">۱) «قابل‌مشاهده کردن گوشی» را بزنید.\n۲) روی کامپیوتر در تنظیمات بلوتوث، Add device را بزنید و این گوشی را انتخاب کنید.\n۳) گوشی به‌عنوان کیبورد و موس وصل می‌شود. دفعه بعد فقط کامپیوتر را از همین‌جا انتخاب کنید.</string>
+    <string name="bt_perm">اجازه بلوتوث لازم است</string>
+    <string name="searching">در حال پیدا کردن CamKey Receiver روی وای‌فای…</string>
+    <string name="not_found">کامپیوتری پیدا نشد. CamKey Receiver روی همان وای‌فای اجراست؟</string>
+    <string name="enter_ip">آدرس IP کامپیوتر (در CamKey Receiver نمایش داده می‌شود)</string>
+    <string name="usb_help">۱) CamKey Receiver را روی کامپیوتر اجرا کنید.\n۲) USB debugging را در گزینه‌های توسعه‌دهنده روشن کنید و کابل را وصل کنید.\n۳) برنامه خودش adb reverse را اجرا می‌کند و گوشی از طریق کابل وصل می‌شود.</string>
+    <string name="ok">باشه</string>
+    <string name="cancel">لغو</string>
+
+    <string name="calib_title">جای کیبورد</string>
+    <string name="calib_homerow">دست‌ها روی ردیف اصلی (سریع، روی هر میزی)</string>
+    <string name="calib_corners">کیبورد چاپی – لمس ۴ کلید (دقیق)</string>
+    <string name="calibrated">کیبورد تنظیم شد ✓</string>
+    <string name="msg_no_hands">دست‌هایتان را جلوی دوربین بیاورید</string>
+    <string name="msg_not_calibrated">برای قرار دادن کیبورد «تنظیم کیبورد» را بزنید</string>
+    <string name="msg_calib_homerow">دو دست را در حالت تایپ بگذارید (اشاره‌ها روی F و J) و ثابت نگه دارید</string>
+    <string name="msg_calib_corner">با انگشت اشاره %1$s را لمس کنید و نگه دارید (%2$d/4)</string>
+    <string name="msg_calib_move">انگشت را بردارید</string>
+    <string-array name="corner_names">
+        <item>کلید ` (بالا چپ)</item>
+        <item>Backspace (بالا راست)</item>
+        <item>کلید / (پایین راست)</item>
+        <item>کلید Z (پایین چپ)</item>
+    </string-array>
+
+    <string name="practice_stats">%1$d کلمه در دقیقه · دقت %2$d%% · %3$d/%4$d</string>
+    <string name="practice_done">تمام! %1$d کلمه در دقیقه · دقت %2$d%% – جمله بعدی…</string>
+    <string name="no_clip">کلیپ‌بورد خالی است</string>
+
+    <string name="s_camera">دوربین</string>
+    <string name="s_front">استفاده از دوربین جلو</string>
+    <string name="s_overhead">دوربین بالای دست‌هاست (از بالا نگاه می‌کند)</string>
+    <string name="s_typing">تایپ</string>
+    <string name="s_tap_sens">حساسیت ضربه</string>
+    <string name="s_suppress">فیلتر حرکت انگشتان کناری (میلی‌ثانیه)</string>
+    <string name="s_row">فاصله ردیف‌ها (بعد از تغییر دوباره تنظیم کنید)</string>
+    <string name="s_finger_bias">اصلاح هوشمند انگشت به کلید</string>
+    <string name="s_left_thumb">شست چپ = Backspace</string>
+    <string name="s_reanchor">تنظیم خودکار جای کیبورد وقتی دست‌ها استراحت می‌کنند</string>
+    <string name="s_persian">برچسب فارسی کلیدها</string>
+    <string name="s_mouse">موس</string>
+    <string name="s_mouse_speed">سرعت موس</string>
+    <string name="s_mouse_accel">شتاب موس</string>
+    <string name="s_scroll">سرعت اسکرول</string>
+    <string name="s_inv_x">برعکس کردن افقی</string>
+    <string name="s_inv_y">برعکس کردن عمودی</string>
+    <string name="s_modes">تعویض حالت</string>
+    <string name="s_auto_mode">خودکار: دو دست = کیبورد، یک دست = موس</string>
+    <string name="s_palm">کف دست باز (۱ ثانیه) حالت را عوض می‌کند</string>
+    <string name="s_feedback">بازخورد و سایر</string>
+    <string name="s_haptics">لرزش با هر کلید</string>
+    <string name="s_sound">صدای کلیک با هر کلید</string>
+    <string name="s_skeleton">نمایش اسکلت دست</string>
+    <string name="s_gpu">استفاده از GPU (سریع‌تر)</string>
+    <string name="s_dict_fa">زبان گفتار به متن: فارسی (خاموش = انگلیسی)</string>
+    <string name="s_help">نکته: دکمه کم‌کردن صدا بین کیبورد و موس جابه‌جا می‌کند، دکمه زیاد کردن صدا Backspace است. موس: حرکت کف دست = نشانگر، مشت = برداشتن موس، نیشگون شست و اشاره = کلیک/درگ، شست و وسطی = کلیک راست، دو انگشت بالا/پایین = اسکرول.</string>
+</resources>

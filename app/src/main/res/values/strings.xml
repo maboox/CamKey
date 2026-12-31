@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CamKey</string>
+    <string name="connect">Connect</string>
+    <string name="calibrate">Calibrate</string>
+    <string name="practice">Practice</string>
+    <string name="settings">Settings</string>
+    <string name="mode_keyboard">⌨ Keyboard</string>
+    <string name="mode_mouse">🖱 Mouse</string>
+    <string name="typed_hint">Typed text appears here</string>
+    <string name="status_local">Test mode – typing stays on this phone</string>
+    <string name="need_camera">Camera permission is needed</string>
+    <string name="model_failed">Hand tracking could not start on this phone</string>
+
+    <string name="conn_title">Send typing to…</string>
+    <string name="conn_local">This phone only (test / practice)</string>
+    <string name="conn_bt">Bluetooth keyboard &amp; mouse (no PC app needed)</string>
+    <string name="conn_wifi_auto">Wi-Fi – find my computer</string>
+    <string name="conn_wifi_ip">Wi-Fi – enter IP address</string>
+    <string name="conn_usb">USB cable</string>
+
+    <string name="bt_title">Bluetooth</string>
+    <string name="bt_discoverable">Make phone visible</string>
+    <string name="bt_help">1) Tap Make phone visible.\n2) On your computer open Bluetooth settings → Add device → pick this phone.\n3) It connects as a keyboard + mouse. Next time just pick the computer here.</string>
+    <string name="bt_perm">Bluetooth permission is needed</string>
+    <string name="searching">Looking for CamKey Receiver on your Wi-Fi…</string>
+    <string name="not_found">No computer found. Is CamKey Receiver running on the same Wi-Fi?</string>
+    <string name="enter_ip">Computer IP address (shown by CamKey Receiver)</string>
+    <string name="usb_help">1) Run CamKey Receiver on the computer.\n2) Turn on USB debugging on the phone (Developer options) and plug in the cable.\n3) The receiver runs adb reverse automatically and the phone connects over the cable.</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="calib_title">Place the keyboard</string>
+    <string name="calib_homerow">Hands on home row (quick, any desk)</string>
+    <string name="calib_corners">Printed keyboard – touch 4 keys (precise)</string>
+    <string name="calibrated">Keyboard placed ✓</string>
+    <string name="msg_no_hands">Show your hands to the camera</string>
+    <string name="msg_not_calibrated">Tap Calibrate to place the keyboard</string>
+    <string name="msg_calib_homerow">Rest both hands in typing position (index fingers on F and J) and hold still</string>
+    <string name="msg_calib_corner">Touch %1$s with your index finger and hold (%2$d/4)</string>
+    <string name="msg_calib_move">Lift your finger</string>
+    <string-array name="corner_names">
+        <item>the ` key (top left)</item>
+        <item>Backspace (top right)</item>
+        <item>the / key (bottom right)</item>
+        <item>the Z key (bottom left)</item>
+    </string-array>
+
+    <string name="practice_stats">%1$d WPM · %2$d%% accuracy · %3$d/%4$d</string>
+    <string name="practice_done">Done! %1$d WPM · %2$d%% accuracy – next sentence…</string>
+    <string name="dictate">🎤</string>
+    <string name="clipboard">📋</string>
+    <string name="no_clip">Clipboard is empty</string>
+
+    <string name="s_camera">Camera</string>
+    <string name="s_front">Use front camera</string>
+    <string name="s_overhead">Camera is above my hands (looking down)</string>
+    <string name="s_typing">Typing</string>
+    <string name="s_tap_sens">Tap sensitivity</string>
+    <string name="s_suppress">Finger-noise filter (ms)</string>
+    <string name="s_row">Row spacing (re-calibrate after change)</string>
+    <string name="s_finger_bias">Smart finger-to-key correction</string>
+    <string name="s_left_thumb">Left thumb = Backspace</string>
+    <string name="s_reanchor">Auto re-align keyboard when hands rest</string>
+    <string name="s_persian">Persian key labels</string>
+    <string name="s_mouse">Mouse</string>
+    <string name="s_mouse_speed">Mouse speed</string>
+    <string name="s_mouse_accel">Mouse acceleration</string>
+    <string name="s_scroll">Scroll speed</string>
+    <string name="s_inv_x">Invert horizontal</string>
+    <string name="s_inv_y">Invert vertical</string>
+    <string name="s_modes">Switching</string>
+    <string name="s_auto_mode">Auto: 2 hands = keyboard, 1 hand = mouse</string>
+    <string name="s_palm">Open palm (hold 1s) switches mode</string>
+    <string name="s_feedback">Feedback &amp; other</string>
+    <string name="s_haptics">Vibrate on key</string>
+    <string name="s_sound">Click sound on key</string>
+    <string name="s_skeleton">Show hand skeleton</string>
+    <string name="s_gpu">Use GPU (faster)</string>
+    <string name="s_dict_fa">Dictation language: Persian (off = English)</string>
+    <string name="s_help">Tips: volume-down switches keyboard/mouse, volume-up is Backspace. Mouse: move palm = cursor, fist = lift, thumb+index pinch = click/drag, thumb+middle = right click, two fingers up/down = scroll.</string>
+</resources>
